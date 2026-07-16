@@ -1,0 +1,31 @@
+menu={
+    'Pizza':50,
+    'Pasta':40,
+    'Burger':60,
+    'Salad':70,
+    'Coffee':80
+}
+#Greet
+print("Wlcome To Python Restaurant")
+print("Pizza: Rs 50\nPasta: Rs 40\nBurger: Rs 60\nSalad: Rs 70\nCoffe:Rs 80")
+
+order_total=0
+item1=input("Enter the name of the item you want to order:")
+if item1 in menu:
+    order_total+=menu[item1]
+    print("Your item has been added to your order",item1)
+
+else:
+    print("Ordered item is not available yet!",item1)
+           
+another_order=input("Do you want to add another items?(Yes/No):")
+if another_order=="Yes":
+    item2=input("Enter the name of second item:")
+    if item2 in menu:
+        order_total+=menu[item2]
+        print("Item has been added to order",item2)
+    else:
+      print("Ordered item is not available!",item2)
+print("The total amount of items to pay is:", order_total)
+        print("Ordered item is not available!",item2)
+print("The total amount of items to pay is:", order_total)
